@@ -1,17 +1,5 @@
-# truco_contador
+# Truco_Contra_IA
 
-A new Flutter project.
+Projeto desenvolvido pelo estudante Pedro Henrique Kuyava Cardoso, sob orientação do professor Vinícius Bortolini (SIAPE 1279203) na disciplina de Programação Mobile, no curso técnico de informática do campus União da Vitória.
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Esse projeto é um simples jogo de truco onde você joga contra uma IA, onde você pode realizar diversas ações, como pedir truco, correr, esconder carta, entre outras diversas funções dentro do jogo.
